@@ -1,7 +1,6 @@
 @font-face{font-family:'Fredoka';font-weight:600;font-display:swap;src:url(fonts/fredoka-600.woff2) format('woff2')}
 @font-face{font-family:'Lexend';font-weight:100 900;font-display:swap;src:url(fonts/lexend.woff2) format('woff2')}
 :root{--ink:oklch(0.23 0.035 265);--muted:oklch(0.4 0.045 265);--surface:oklch(0.995 0.004 85);--accent:oklch(0.52 0.17 262);--no:oklch(0.82 0.11 32);--ph:oklch(0.91 0.13 95);--sel:oklch(0.9 0.06 262);--bg:oklch(0.88 0.07 30);--line:oklch(0.85 0.045 30);--slot:oklch(0.965 0.03 30);--half:oklch(0.82 0.08 195);--quarter:oklch(0.91 0.12 95);--dot:oklch(0.8 0.09 245);--hours:oklch(0.56 0.18 28);--minutes:oklch(0.45 0.1 200);--outline:var(--ink);--drop:var(--ink);color-scheme:light}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--ink:oklch(0.93 0.008 85);--muted:oklch(0.78 0.02 85);--surface:oklch(0.23 0.01 70);--accent:oklch(0.8 0.1 262);--no:oklch(0.5 0.1 32);--ph:oklch(0.45 0.08 95);--sel:oklch(0.35 0.06 262);--bg:oklch(0.17 0.006 70);--line:oklch(0.36 0.01 70);--slot:oklch(0.29 0.03 30);--half:oklch(0.45 0.07 195);--quarter:oklch(0.55 0.1 95);--dot:oklch(0.45 0.08 245);--hours:oklch(0.68 0.17 28);--minutes:oklch(0.72 0.1 200);--drop:oklch(0 0 0 / 0.55)}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Lexend',system-ui,sans-serif}
 h1,h2,h3{font-family:'Fredoka',ui-rounded,system-ui,sans-serif;font-weight:600;line-height:1.2;margin:0}
 h1,h2,h3,p,li{overflow-wrap:break-word;hyphens:auto}
