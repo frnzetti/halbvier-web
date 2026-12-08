@@ -33,7 +33,9 @@ details[open] .chev{transform:rotate(90deg)}
 /* The pages change with a view transition: the pill of the page on slides under the names, which stay. */
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 .nav-pill{position:absolute;inset:0;z-index:0;border-radius:999px;background:var(--sel);box-shadow:inset 0 0 0 2.5px var(--outline);view-transition-name:nav-pill}
-.nav-label{position:relative;z-index:1}
+.nav-label{position:relative;z-index:1;display:inline-grid}
+/* Each name keeps the room of its bold form, so the bar is as wide on every page. */
+.nav-label::after{content:attr(data-label) / "";font-weight:600;height:0;visibility:hidden;overflow:hidden}
 /* The group draws the pill itself: pictures of a narrow and a wide pill would be scaled out of shape. */
 ::view-transition-group(nav-pill){animation-duration:.4s;animation-timing-function:cubic-bezier(.2,.9,.25,1);border-radius:999px;background:var(--sel);box-shadow:inset 0 0 0 2.5px var(--outline)}
 ::view-transition-old(nav-pill),::view-transition-new(nav-pill){animation:none;opacity:0}
