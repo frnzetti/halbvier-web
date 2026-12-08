@@ -29,3 +29,9 @@ a{color:var(--accent);text-underline-offset:.18em}a:hover{color:var(--ink)}
 summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
 details[open] .chev{transform:rotate(90deg)}
 *{box-sizing:border-box}
+
+/* The pages change with a view transition: the pill of the page on slides under the names, which stay. */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+.nav-pill{position:absolute;inset:0;z-index:0;border-radius:999px;background:var(--sel);box-shadow:inset 0 0 0 2.5px var(--outline);view-transition-name:nav-pill}
+.nav-label{position:relative;z-index:1}
+::view-transition-group(nav-pill){animation-duration:.4s;animation-timing-function:cubic-bezier(.2,.9,.25,1)}
